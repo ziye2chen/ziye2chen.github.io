@@ -1,19 +1,13 @@
-# 🧑‍🚀 Personal Homepage Template [[Preview](https://w-r-s.github.io/academic-homepage-template/)]
+# Ziye Chen’s academic homepage
 
-This repository is a reusable academic and personal homepage template. The visible profile belongs to a fictional person; names, affiliations, projects, publications, awards, and contact details are sample content only.
+[Visit the homepage](https://ziye2chen.github.io/)
 
-Start locally with:
+The site uses static HTML, CSS, and JavaScript. To preview it from the repository root, run:
 
-```bash
-python3 -m http.server 8080 --bind 127.0.0.1
+```sh
+python -m http.server 8080 --bind 127.0.0.1
 ```
 
-Before publishing, replace the sample identity and links in `index.html` and the placeholder assets in `images/template/`.
+Open [http://127.0.0.1:8080](http://127.0.0.1:8080). GitHub Pages serves the files at the root of `main`.
 
-This homepage benefits from many projects and tools, including but not limited to:
-
-- Claude Code with Opus 4.6
-- CodeX with GPT-5.5
-- Audio-Interaction: https://xzf-thu.github.io/Audio-Interaction/
-
-> Keep the layout, customize the content, and make it yours.
+The design is adapted from the [Academic Homepage Template](https://w-r-s.github.io/academic-homepage-template/). The profile and portrait are from [Ziye’s Notion homepage](https://ziyechen.notion.site/). The publication previews use figures from the [AR1-ZO paper](https://arxiv.org/abs/2605.19767) and the [RIMO repository](https://github.com/ziye2chen/RIMO).
